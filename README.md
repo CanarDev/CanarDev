@@ -12,16 +12,16 @@ ___
     <img width="49%" src="https://raw.githubusercontent.com/CanarDev/CanarDev/main/currentArtwork/ascii_artwork.jpg" alt="artwork ASCII"/>
 </div>
 
-## The Stoning of Saint Stephen
+## The Slave Market
 
 ### Artwork Details
 
-- Date: ca. 1610
-- Category: Drawing, Collage or other Work on Paper
-- Medium: Pen and ink and watercolor on laid paper
+- Date: 1620
+- Category: Print
+- Medium: Etching
 - Image rights: Courtesy National Gallery of Art, Washington
 
-Additional details about the artwork can be found [here](https://www.artsy.net/artwork/hans-freyberger-the-stoning-of-saint-stephen).
+Additional details about the artwork can be found [here](https://www.artsy.net/artwork/jacques-callot-the-slave-market-1).
 
 ### Project Description
 
