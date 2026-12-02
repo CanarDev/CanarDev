@@ -12,16 +12,16 @@ ___
     <img width="49%" src="https://raw.githubusercontent.com/CanarDev/CanarDev/main/currentArtwork/ascii_artwork.jpg" alt="artwork ASCII"/>
 </div>
 
-## Portrait of a Young Man (V.H. Reinnier)
+## The Descent of the Holy Ghost
 
 ### Artwork Details
 
-- Date: Unknown
+- Date: ca. 1450
 - Category: Print
-- Medium: Engraving
+- Medium: Woodcut, hand-colored in tan, brown, orange-red, green, rose, red lake, blue, and gold
 - Image rights: Courtesy National Gallery of Art, Washington
 
-Additional details about the artwork can be found [here](https://www.artsy.net/artwork/jakob-binck-portrait-of-a-young-man-v-dot-h-reinnier).
+Additional details about the artwork can be found [here](https://www.artsy.net/artwork/german-15th-century-the-descent-of-the-holy-ghost-5).
 
 ### Project Description
 
