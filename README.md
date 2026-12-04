@@ -12,16 +12,16 @@ ___
     <img width="49%" src="https://raw.githubusercontent.com/CanarDev/CanarDev/main/currentArtwork/ascii_artwork.jpg" alt="artwork ASCII"/>
 </div>
 
-## The Descent of the Holy Ghost
+## Ranuccio Farnese
 
 ### Artwork Details
 
-- Date: ca. 1450
-- Category: Print
-- Medium: Woodcut, hand-colored in tan, brown, orange-red, green, rose, red lake, blue, and gold
+- Date: 1542
+- Category: Painting
+- Medium: Oil on canvas
 - Image rights: Courtesy National Gallery of Art, Washington
 
-Additional details about the artwork can be found [here](https://www.artsy.net/artwork/german-15th-century-the-descent-of-the-holy-ghost-5).
+Additional details about the artwork can be found [here](https://www.artsy.net/artwork/titian-ranuccio-farnese).
 
 ### Project Description
 
