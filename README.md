@@ -12,16 +12,16 @@ ___
     <img width="49%" src="https://raw.githubusercontent.com/CanarDev/CanarDev/main/currentArtwork/ascii_artwork.jpg" alt="artwork ASCII"/>
 </div>
 
-## Ranuccio Farnese
+## Peckham Rye
 
 ### Artwork Details
 
-- Date: 1542
-- Category: Painting
-- Medium: Oil on canvas
+- Date: 1826
+- Category: Print
+- Medium: Drypoint with aquatint
 - Image rights: Courtesy National Gallery of Art, Washington
 
-Additional details about the artwork can be found [here](https://www.artsy.net/artwork/titian-ranuccio-farnese).
+Additional details about the artwork can be found [here](https://www.artsy.net/artwork/andrew-geddes-peckham-rye).
 
 ### Project Description
 
