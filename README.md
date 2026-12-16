@@ -12,16 +12,16 @@ ___
     <img width="49%" src="https://raw.githubusercontent.com/CanarDev/CanarDev/main/currentArtwork/ascii_artwork.jpg" alt="artwork ASCII"/>
 </div>
 
-## The Flight into Egypt: Crossing a Brook
+## Fortified Bridge against Distant Mountains
 
 ### Artwork Details
 
-- Date: 1654
-- Category: Print
-- Medium: Etching and drypoint
+- Date: ca. 1760
+- Category: Drawing, Collage or other Work on Paper
+- Medium: Pen and brown ink over black chalk
 - Image rights: Courtesy National Gallery of Art, Washington
 
-Additional details about the artwork can be found [here](https://www.artsy.net/artwork/rembrandt-van-rijn-the-flight-into-egypt-crossing-a-brook-1).
+Additional details about the artwork can be found [here](https://www.artsy.net/artwork/pietro-giacomo-palmieri-fortified-bridge-against-distant-mountains).
 
 ### Project Description
 
