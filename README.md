@@ -12,16 +12,16 @@ ___
     <img width="49%" src="https://raw.githubusercontent.com/CanarDev/CanarDev/main/currentArtwork/ascii_artwork.jpg" alt="artwork ASCII"/>
 </div>
 
-## Fortified Bridge against Distant Mountains
+## Whistler with the White Lock
 
 ### Artwork Details
 
-- Date: ca. 1760
-- Category: Drawing, Collage or other Work on Paper
-- Medium: Pen and brown ink over black chalk
+- Date: 1879
+- Category: Print
+- Medium: Etching
 - Image rights: Courtesy National Gallery of Art, Washington
 
-Additional details about the artwork can be found [here](https://www.artsy.net/artwork/pietro-giacomo-palmieri-fortified-bridge-against-distant-mountains).
+Additional details about the artwork can be found [here](https://www.artsy.net/artwork/whistler-with-the-white-lock-1).
 
 ### Project Description
 
