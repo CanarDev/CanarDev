@@ -12,16 +12,16 @@ ___
     <img width="49%" src="https://raw.githubusercontent.com/CanarDev/CanarDev/main/currentArtwork/ascii_artwork.jpg" alt="artwork ASCII"/>
 </div>
 
-## Whistler with the White Lock
+## Carduus Maarianus
 
 ### Artwork Details
 
-- Date: 1879
+- Date: published 1757/1764
 - Category: Print
-- Medium: Etching
+- Medium: Pressed and dried plant inked and pressed between two sheets of paper
 - Image rights: Courtesy National Gallery of Art, Washington
 
-Additional details about the artwork can be found [here](https://www.artsy.net/artwork/whistler-with-the-white-lock-1).
+Additional details about the artwork can be found [here](https://www.artsy.net/artwork/johann-hieronymus-kniphof-carduus-maarianus).
 
 ### Project Description
 
