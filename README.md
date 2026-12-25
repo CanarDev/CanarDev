@@ -12,16 +12,16 @@ ___
     <img width="49%" src="https://raw.githubusercontent.com/CanarDev/CanarDev/main/currentArtwork/ascii_artwork.jpg" alt="artwork ASCII"/>
 </div>
 
-## Carduus Maarianus
+## Evening After The Storm
 
 ### Artwork Details
 
-- Date: published 1757/1764
+- Date: 1886
 - Category: Print
-- Medium: Pressed and dried plant inked and pressed between two sheets of paper
+- Medium: Etching, printed in brown-black ink
 - Image rights: Courtesy National Gallery of Art, Washington
 
-Additional details about the artwork can be found [here](https://www.artsy.net/artwork/johann-hieronymus-kniphof-carduus-maarianus).
+Additional details about the artwork can be found [here](https://www.artsy.net/artwork/john-austin-sands-monks-evening-after-the-storm).
 
 ### Project Description
 
